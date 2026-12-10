@@ -1,0 +1,75 @@
+{
+  "version": "v1",
+  "started_at": "2026-12-10T00:31:29.094534+00:00",
+  "programs": [
+    {
+      "version": "v1",
+      "url": "https://bugbounty.fyi/programs/apple-security-bounty",
+      "run_id": "triage-a7d34b08",
+      "trace_id": "280c1f395b3b4e61931db8bfc4a3cf5f",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "bytes": 156471,
+        "attempts": 1,
+        "elapsed_ms": 3387,
+        "error": null
+      },
+      "extract": {
+        "context_chars": 156421,
+        "prompt_tokens": 88811,
+        "completion_tokens": 562
+      },
+      "score": {
+        "score": 90,
+        "verdict": "GAS",
+        "reasons": [
+          "top reward $5,000,000 (high ceiling)",
+          "5 scope assets listed",
+          "KYC status unknown",
+          "live signals: 7 found"
+        ]
+      },
+      "verdict_text": "Worth auditing: Apple's program offers a very high reward ceiling of $5,000,000, a live status with recent activity, and a broad scope covering Apple devices, services, and software, which gives a solo hunter plenty of attack surface. The biggest risk is that KYC status is unknown, and Apple's high-end payouts go to researchers who can meet strict submission and verification requirements, so a budget-free hunter should confirm the policy terms before investing significant time.",
+      "verdict_tokens": {
+        "prompt": 525,
+        "completion": 152
+      },
+      "total_prompt_tokens": 89336,
+      "total_completion_tokens": 714,
+      "total_tokens": 90050,
+      "elapsed_ms": 38549,
+      "facts": {
+        "program_name": "Apple Security Bounty",
+        "platform": "Self-hosted",
+        "reward_min_usd": null,
+        "reward_max_usd": 5000000,
+        "scope_assets": [
+          "apple.com",
+          "icloud.com",
+          "Apple devices",
+          "services",
+          "software"
+        ],
+        "kyc_required": "unknown",
+        "live_signals": [
+          "Status: Live",
+          "Accepting reports",
+          "Last checked 9 Dec 2026 (3 hours ago)",
+          "Tracked since 11 Nov 2026",
+          "Go to program links to security.apple.com/bounty/",
+          "86 public CVEs listed",
+          "Policy read 15 Nov 2026"
+        ]
+      },
+      "traced": true
+    }
+  ],
+  "totals": {
+    "tokens": 90050,
+    "prompt_tokens": 89336,
+    "elapsed_ms": 38549,
+    "fetches_ok": 1,
+    "fetch_attempts": 1
+  }
+}
