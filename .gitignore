@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.env
+sentry.env
+freemodel.env
+run-results/*
+!run-results/*.json
+DEV-POST-DRAFT.md
