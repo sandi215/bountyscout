@@ -1,0 +1,92 @@
+{
+  "version": "v1",
+  "started_at": "2026-12-10T00:23:50.512835+00:00",
+  "programs": [
+    {
+      "version": "v1",
+      "url": "https://bugbounty.fyi/programs/apple-security-bounty",
+      "run_id": "triage-38b3f969",
+      "trace_id": "f553f3058d8d4233807cc745d886ed03",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "bytes": 156471,
+        "attempts": 1,
+        "elapsed_ms": 2442,
+        "error": null
+      },
+      "extract_error": "APIConnectionError: Connection error.",
+      "score": {
+        "score": 0,
+        "verdict": "SKIP",
+        "reasons": [
+          "extraction failed: APIConnectionError: Connection error."
+        ]
+      },
+      "total_tokens": 0,
+      "verdict_text": "The page fetched fine, but the extraction LLM call failed after retries, so nothing could be scored.",
+      "facts": {},
+      "elapsed_ms": 254764,
+      "traced": true
+    },
+    {
+      "version": "v1",
+      "url": "https://app.intigriti.com/programs/ideals/ideals/detail",
+      "run_id": "triage-75c773a0",
+      "trace_id": "e1474af56f4f46ffb41c9f9f5668cfef",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "bytes": 319471,
+        "attempts": 1,
+        "elapsed_ms": 4179,
+        "error": null
+      },
+      "extract": {
+        "context_chars": 319446,
+        "prompt_tokens": 186760,
+        "completion_tokens": 157
+      },
+      "score": {
+        "score": 25,
+        "verdict": "SKIP",
+        "reasons": [
+          "no reward figure found on page",
+          "no scope assets extracted",
+          "KYC status unknown",
+          "live signals: 3 found"
+        ]
+      },
+      "verdict_text": "Skip this one for now: the program is listed as Open and its page shows a bounty table reaching \u20ac5,000, which is the main reason to look at it. The biggest risk is that no scope assets could be extracted, so a solo hunter with no budget could spend time testing unclear targets, and KYC requirements are unknown, which could block payout after a find.",
+      "verdict_tokens": {
+        "prompt": 442,
+        "completion": 231
+      },
+      "total_prompt_tokens": 187202,
+      "total_completion_tokens": 388,
+      "total_tokens": 187590,
+      "elapsed_ms": 73537,
+      "facts": {
+        "program_name": "Ideals Bug Bounty Program",
+        "platform": "Intigriti",
+        "reward_min_usd": null,
+        "reward_max_usd": null,
+        "scope_assets": [],
+        "kyc_required": "unknown",
+        "live_signals": [
+          "Status label shows 'Open'",
+          "Program page served with bounty tier table (Tier 1 up to \u20ac5,000, Tier 2 up to \u20ac600)",
+          "Login/sign-up prompt to submit or apply to the program"
+        ]
+      },
+      "traced": true
+    }
+  ],
+  "totals": {
+    "tokens": 187590,
+    "prompt_tokens": 187202,
+    "elapsed_ms": 328301,
+    "fetches_ok": 2,
+    "fetch_attempts": 2
+  }
+}
