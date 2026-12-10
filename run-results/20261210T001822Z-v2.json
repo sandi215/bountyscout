@@ -1,0 +1,120 @@
+{
+  "version": "v2",
+  "started_at": "2026-12-10T00:29:44.574207+00:00",
+  "programs": [
+    {
+      "version": "v2",
+      "url": "https://bugbounty.fyi/programs/apple-security-bounty",
+      "run_id": "triage-6f510a91",
+      "trace_id": "78d24da991e3467eb4c4760f2fd4483c",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "bytes": 156471,
+        "attempts": 1,
+        "elapsed_ms": 4138,
+        "error": null
+      },
+      "extract": {
+        "context_chars": 6000,
+        "prompt_tokens": 2829,
+        "completion_tokens": 476
+      },
+      "score": {
+        "score": 65,
+        "verdict": "PARK",
+        "reasons": [
+          "top reward $5,000,000 (high ceiling)",
+          "no scope assets extracted",
+          "KYC status unknown",
+          "live signals: 6 found"
+        ]
+      },
+      "verdict_text": "Apple Security Bounty's standout pro is its $5,000,000 top reward ceiling, which is among the highest in the industry and makes it attractive if you can land a high-impact find in a real, reachable attack surface. The biggest risk for a solo hunter with no budget is that the scope extraction came back empty and KYC status is unknown, so you could spend significant time on research without knowing which assets are in bounds or whether payout requires identity verification, which argues for parking it until you've confirmed both from the official policy.",
+      "verdict_tokens": {
+        "prompt": 482,
+        "completion": 166
+      },
+      "total_prompt_tokens": 3311,
+      "total_completion_tokens": 642,
+      "total_tokens": 3953,
+      "elapsed_ms": 242810,
+      "facts": {
+        "program_name": "Apple Security Bounty",
+        "platform": "Self-hosted",
+        "reward_min_usd": null,
+        "reward_max_usd": 5000000,
+        "scope_assets": [],
+        "kyc_required": "unknown",
+        "live_signals": [
+          "Policy summarised and read 15 Nov 2026",
+          "Report through their form",
+          "CVE entries for Google Chrome fixes prior to 158.0.8127.36",
+          "Audition vulnerability advisories listed",
+          "Changes feed with RSS",
+          "Top reward $5,000,000"
+        ]
+      },
+      "traced": true
+    },
+    {
+      "version": "v2",
+      "url": "https://app.intigriti.com/programs/ideals/ideals/detail",
+      "run_id": "triage-efd95840",
+      "trace_id": "6edbbe19ec73447397e50c1a377b1165",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "bytes": 319471,
+        "attempts": 1,
+        "elapsed_ms": 2966,
+        "error": null
+      },
+      "extract": {
+        "context_chars": 501,
+        "prompt_tokens": 465,
+        "completion_tokens": 143
+      },
+      "score": {
+        "score": 25,
+        "verdict": "SKIP",
+        "reasons": [
+          "no reward figure found on page",
+          "no scope assets extracted",
+          "KYC status unknown",
+          "live signals: 3 found"
+        ]
+      },
+      "verdict_text": "The Ideals Bug Bounty Program scores 25/100 (SKIP) because the extracted facts are thin: no reward figures, no scope assets, and unknown KYC status, though it is live on Intigriti with defined CVSS-based severity tiers. The biggest pro is that it is an active, legitimately hosted program with clear severity definitions, so a valid submission could be paid. The biggest risk for a solo hunter with no budget is that without a listed scope you could spend hours testing out-of-scope assets, and without reward figures you cannot tell whether the effort is worth it, so verify the scope and payout range on the Intigriti page before committing any time.",
+      "verdict_tokens": {
+        "prompt": 423,
+        "completion": 215
+      },
+      "total_prompt_tokens": 888,
+      "total_completion_tokens": 358,
+      "total_tokens": 1246,
+      "elapsed_ms": 111228,
+      "facts": {
+        "program_name": "Ideals Bug Bounty Program",
+        "platform": "Intigriti",
+        "reward_min_usd": null,
+        "reward_max_usd": null,
+        "scope_assets": [],
+        "kyc_required": "unknown",
+        "live_signals": [
+          "Program page hosted on Intigriti",
+          "Severity tiers Low through Critical defined with CVSS ranges",
+          "Submissions accepted with a valid Intigriti account"
+        ]
+      },
+      "traced": true
+    }
+  ],
+  "totals": {
+    "tokens": 5199,
+    "prompt_tokens": 4199,
+    "elapsed_ms": 354038,
+    "fetches_ok": 2,
+    "fetch_attempts": 2
+  }
+}
